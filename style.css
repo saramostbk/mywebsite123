@@ -1,0 +1,91 @@
+body {
+    background-color: #3b2a1a;
+    color: gold;
+    font-family: Arial;
+    margin: 0;
+}
+
+.header {
+    background-color: #5a3e1b;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu a {
+    color: gold;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: white;
+}
+
+.title {
+    animation: show 3s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+/* 2. ثم نطبقها على img4 */
+.img4 {
+    animation: shake 0.5s infinite;
+     width: 300px; 
+     height: auto; 
+      margin-top: -400;  
+       margin-bottom: auto;
+       display: block;       
+    margin-left: auto;
+    margin-right: auto;
+}
+.content {
+    padding: 20px;
+}
+h2 {
+    color: #ffd700;
+}
+
+img {
+    width: 600px;
+    border: 3px solid gold;
+    margin-top: -500px;
+    float: right;
+
+}
+
+button {
+    background-color: gold;
+    color: brown;
+    padding: 10px;
+    border: none;
+}
+.menu-box {
+    display: flex;
+}
+
+.menu-left, .menu-right {
+    width: 50%;
+}
+.book-box {
+display: flex;
+}
+.book-right,.book-left{
+     width: 50%;
+}
+input {
+    padding: 5px;
+}
+input {
+    margin-bottom: 10px;
+}
+textarea{
+    height: 250px;
+    width: 250;
+}

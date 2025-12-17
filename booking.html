@@ -1,0 +1,59 @@
+<html>
+<head>
+    <title>Booking</title>
+    <p id="count">Available Tables: 5</p>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Table Booking</h1>
+    <a href="project.html">Back to Home</a>
+</div>
+
+<div class="content">
+    <div class =book-box>
+<div class="book-right">
+    <p>Table Number:</p>
+    <input type="text" placeholder="Enter table number">
+
+    <p>Number of Visitors:</p>
+    <input type="number" placeholder="Enter number">
+
+    <p>the resoan of booking</p>
+<input textarea  rows="10" cols="50"placeholder=Entre the resoan>
+</div>
+
+<div class="book-left">
+    <p>Choose Place:</p>
+
+    <input type="radio" name="place">
+    <label>Indoor (50 LE)</label>
+    <br>
+
+    <input type="radio" name="place">
+    <label>Outdoor (70 LE)</label>
+    <br><br>
+
+    <p>Booking Time:</p>
+    <input type="radio" name="time">
+    <label>1 Hour (Free)</label>
+    <br>
+
+    <input type="radio" name="time">
+    <label>2 Hours (20 LE)</label>
+    <br>
+
+    <input type="radio" name="time">
+    <label>3 Hours (40 LE)</label>
+    <br><br>
+
+   <button onclick="bookTable()">Book Now</button>
+</div>
+</div>
+</div>
+
+</body>
+</html>
